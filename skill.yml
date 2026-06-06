@@ -4,7 +4,7 @@ description: |
   This skill guides your agent to use UniversalBlenderMCP (UBM) - the core MCP server.
   
   UBM is the engine, LBD is the guide.
-version: 0.1.0
+version = "26.3.20260606"
 author: StarSails
 type: skill
 
