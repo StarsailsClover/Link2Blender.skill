@@ -1,0 +1,31 @@
+name: Link2Blender
+description: |
+  Connect your AI Agent to Blender to create models, animations and games for you.
+  This skill guides your agent to use UniversalBlenderMCP (UBM) - the core MCP server.
+  
+  UBM is the engine, LBD is the guide.
+version: 0.1.0
+author: StarSails
+type: skill
+
+requirements:
+  universal-blender-mcp: ">=0.1.0"
+
+entry_point: src.skill:Link2BlenderSkill
+
+capabilities:
+  - ubm_configuration      # Configure UBM environment
+  - ubm_teaching             # Teach how to use UBM
+  - scene_understanding      # Enhanced scene understanding
+  - workflow_templates       # Predefined workflows
+  - error_assistance         # Error diagnosis and help
+
+compatible_ubm_versions:
+  - ">=0.1.0"
+  - "<0.2.0"
+
+# UBM is the core, LBD is the guide
+core_dependency:
+  name: universal-blender-mcp
+  description: "UBM provides all actual Blender operations"
+  repository: "https://github.com/Starsails/UniversalBlenderMCP"

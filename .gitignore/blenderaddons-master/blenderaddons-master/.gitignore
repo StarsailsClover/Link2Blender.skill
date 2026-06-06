@@ -1,0 +1,11 @@
+/vertexcolorcombine.py
+/cm-base.b64
+/cm-gpl.b64
+/createmesh-base .py
+/cm-op.b64
+/createmesh-gpl .py
+/createmesh-op .py
+*.blend1
+*.pyc
+tasks.json
+prometheus.zip
